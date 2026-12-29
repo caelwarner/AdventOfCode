@@ -10,4 +10,9 @@ data class Vec2(val x: Int, val y: Int) {
     fun up(): Vec2 = Vec2(x, y - 1)
     fun left(): Vec2 = Vec2(x - 1, y)
     fun right(): Vec2 = Vec2(x + 1, y)
+
+    fun down(n: Int) = Vec2(x, y + n)
+    fun up(n: Int) = Vec2(x, y - n)
+    fun left(n: Int) = Vec2(x - n, y)
+    fun right(n: Int) = Vec2(x + n, y)
 }
